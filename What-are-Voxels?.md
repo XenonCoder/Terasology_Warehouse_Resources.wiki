@@ -1,6 +1,3 @@
-## What are voxels?
-<br/>
-
 A voxel (volumetric pixel) is a unit of volume measurement. The voxel is the three-dimensional counterpart of the two-dimensional pixel (which represents the unit of the area), and therefore the buffer volume (a large 3D voxel array) of voxels can be considered as the three-dimensional counterpart of the two-dimensional pixel buffer. The volumetric graphics is the sector of the computer graphics that employs the buffer volume for the representation of the scenes and concerns the synthesis, manipulation, and rendering of such scenes. Volumetric graphics are the three-dimensional counterpart of raster graphics.
 <br/><br/>
 
