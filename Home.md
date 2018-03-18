@@ -10,7 +10,7 @@ The idea is to create voxel-style 3d models different from the usual Minecraft c
 This wiki will include documentation on the process of creating 3D models, textures, and the entire export process, and optimization of models within Blender.
 <br/>
 
-Infine verrà scritta la documentazione per importare i modelli all'interno di Terasology, mediante un modulo specifico "TeraMobs", utile per testare tutti i modelli e verificare i risultati ottenuti.
+Finally, the documentation will be written to import the Terasology models, using a specific "TeraMobs" module, useful for testing all the models and the results obtained.
 <br/>
 
 Feel free to contact us, for new ideas, and suggestions, opening a discussion within this repository (issues). In addition to this you can create new content, or modify and improve the content already present by sending your changes and new jobs (pull requests).
