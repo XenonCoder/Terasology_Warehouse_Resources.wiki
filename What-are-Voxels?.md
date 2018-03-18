@@ -28,4 +28,7 @@ Voxels are used in so-called height maps; these are rectangular matrices that co
 ## Examples:
 <br/>
 
+Some examples of voxel models:
+<br/>
+
 ![Voxel_Model_Example](https://s14.postimg.org/70px48att/Voxel_Model_Example.jpg)
