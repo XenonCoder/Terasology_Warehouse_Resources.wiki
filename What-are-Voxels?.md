@@ -23,3 +23,9 @@ Volumetric display is a visualization method that deals with the representation,
 <br/>
 
 Voxels are used in so-called height maps; these are rectangular matrices that contain height values. Each element of the matrix can be associated with a non-cubic voxel with height equal to the height defined by the matrix and with a fixed size basis and equal for all the locations of the matrix. The height maps contain a single value for each point on the 2D grid, in this way you can represent simple surfaces but not complex surfaces that overlap. Height maps are often used in graphic applications and videogames (even Terasology uses this technique).
+<br/><br/>
+
+## Examples:
+<br/>
+
+![Voxel_Model_Example](https://s14.postimg.org/70px48att/Voxel_Model_Example.jpg)
