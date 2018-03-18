@@ -31,10 +31,10 @@ Voxels are used in so-called height maps; these are rectangular matrices that co
 Magicavoxel, grid for positioning voxels:
 <br/>
 
-![Magicavoxel_Grid](https://s14.postimg.org/stn81yxld/Voxel_Editor_Grid.png)
+![Magicavoxel_Grid](https://s14.postimg.org/3rg3bkozl/Voxel_Editor_Grid.jpg)
 <br/>
 
 Some examples of voxel models:
 <br/>
 
-![Voxel_Model_Example](https://s14.postimg.org/70px48att/Voxel_Model_Example.jpg)
+![Voxel_Character_Simple](https://s14.postimg.org/lhhrwon5t/Voxel_Character_Simple.jpg)
