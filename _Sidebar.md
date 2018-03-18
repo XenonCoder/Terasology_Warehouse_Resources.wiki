@@ -2,6 +2,7 @@
   - **[[Home]]**
   - [[What are Voxels?]]
   - [[Required softwares]]
+  - [[Conventions and workflow]]
 
 ### Software guide of 3d graphics:
   - [[MagicaVoxel]]
