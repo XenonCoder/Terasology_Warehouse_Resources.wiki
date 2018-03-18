@@ -28,6 +28,12 @@ Voxels are used in so-called height maps; these are rectangular matrices that co
 ## Examples:
 <br/>
 
+Magicavoxel, grid for positioning voxels:
+<br/>
+
+![Magicavoxel_Grid](https://s14.postimg.org/stn81yxld/Voxel_Editor_Grid.png)
+<br/>
+
 Some examples of voxel models:
 <br/>
 
